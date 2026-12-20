@@ -48,7 +48,7 @@ Never commit `.env.local`. Provider keys are read only by the server route.
 
 ## Open-source and hosted deployment
 
-The source is licensed under the [MIT License](LICENSE). The application uses
+The source is licensed under the [MITNC-1.0 (MIT + NO CLAUDE) License](LICENSE). The application uses
 a Next.js server route, so GitHub Pages is not a complete host for the chat
 application. The reference deployment connects this GitHub repository to
 Vercel.
